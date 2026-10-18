@@ -27,7 +27,8 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Switch } from "@/components/ui/switch";
-import { Network, Plus, Users, ArrowRight, FolderPlus, Trash2, LogOut, Upload, FileText, Copy, Check, KeyRound, Loader2, Sparkles } from "lucide-react";
+import { Plus, Users, ArrowRight, FolderPlus, Trash2, LogOut, Upload, FileText, Copy, Check, KeyRound, Loader2, Sparkles } from "lucide-react";
+import { BrandLogo } from "@/components/BrandLogo";
 
 const apiKeySchema = z.object({
   apiKey: z.string().min(1, "An OpenAI API key is required"),
@@ -224,10 +225,7 @@ export default function Dashboard() {
       <header className="sticky top-0 z-30 w-full border-b bg-card/80 backdrop-blur-md">
         <div className="container mx-auto px-3 sm:px-4 py-2 sm:h-16 sm:py-0 flex flex-wrap items-center justify-between gap-2">
           <div className="flex items-center gap-2">
-            <div className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center shrink-0">
-              <Network className="w-4 h-4 text-primary-foreground" />
-            </div>
-            <span className="font-mono font-bold text-lg">OntoConsens</span>
+            <BrandLogo layout="horizontal" />
           </div>
           <div className="flex items-center gap-2 flex-wrap justify-end">
             <Dialog open={joinOpen} onOpenChange={setJoinOpen}>

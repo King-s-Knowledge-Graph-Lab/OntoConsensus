@@ -9,7 +9,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Card, CardContent, CardHeader, CardTitle, CardFooter } from "@/components/ui/card";
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
-import { Network } from "lucide-react";
+import { BrandLogo } from "@/components/BrandLogo";
 
 const registerSchema = z.object({
   username: z.string().min(3, "Username must be at least 3 characters").max(32, "Username too long"),
@@ -86,10 +86,9 @@ export default function Register() {
     <div className="min-h-screen flex flex-col items-center justify-center p-4 bg-background">
       <div className="w-full max-w-md space-y-8">
         <div className="flex flex-col items-center justify-center space-y-2">
-          <div className="w-12 h-12 bg-primary rounded-xl flex items-center justify-center shadow-lg">
-            <Network className="w-6 h-6 text-primary-foreground" />
-          </div>
-          <h1 className="text-2xl font-bold tracking-tight text-foreground font-mono">OntoConsens</h1>
+          <h1>
+            <BrandLogo className="w-40 h-auto" />
+          </h1>
         </div>
 
         <Card className="border-border/50 shadow-xl shadow-black/5">
